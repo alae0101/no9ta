@@ -1,0 +1,66 @@
+.highlight {
+  padding: 120px 0;
+  background: var(--bg-primary);
+  position: relative;
+  overflow: hidden;
+}
+
+.highlight::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 700px;
+  height: 400px;
+  background: radial-gradient(ellipse, rgba(255, 122, 24, 0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.highlight-inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.highlight-title {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  max-width: 800px;
+}
+
+.hl-word {
+  display: inline;
+}
+
+.hl-accent {
+  color: var(--accent);
+  position: relative;
+}
+
+/* Dots */
+.hl-dot {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.hl-dot-1 { width: 16px; height: 16px; top: 20%; left: 8%; }
+.hl-dot-2 { width: 8px; height: 8px; top: 35%; left: 18%; }
+.hl-dot-3 { width: 12px; height: 12px; bottom: 20%; right: 10%; }
+.hl-dot-4 { width: 6px; height: 6px; bottom: 35%; right: 22%; }
+.hl-dot-5 { width: 10px; height: 10px; top: 60%; left: 5%; }
+.hl-dot-6 { width: 14px; height: 14px; top: 15%; right: 15%; }
+
+@media (max-width: 768px) {
+  .highlight {
+    padding: 80px 0;
+  }
+  .highlight-title {
+    font-size: 1.8rem;
+  }
+}
